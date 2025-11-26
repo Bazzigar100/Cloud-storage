@@ -1,0 +1,26 @@
+:root{
+	--bg:#f4f6fb; --card:#fff; --accent:#2b7cff; --muted:#6b7280; --gold:#f6b93b;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);margin:0;padding:20px;color:#111}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+h1{font-size:20px;margin:0}
+.card{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 1px 4px rgba(20,20,30,0.06);margin-bottom:12px}
+main{max-width:920px;margin:0 auto}
+input{display:block;width:100%;padding:10px;margin:8px 0;border:1px solid #e5e7eb;border-radius:6px}
+button{background:var(--accent);color:#fff;border:none;padding:10px 12px;border-radius:6px;cursor:pointer}
+.row{display:flex;align-items:center}
+.space-between{justify-content:space-between}
+.hidden{display:none}
+.email{color:var(--muted);font-size:13px}
+.badge{background:linear-gradient(90deg,#ffd57a,#ffb100);padding:4px 8px;border-radius:999px;color:#222;margin-left:8px;font-weight:700}
+.actions{margin:12px 0}
+.file-label input{display:block;margin-top:6px}
+#filesList ul{padding-left:18px}
+.premium{display:flex;gap:8px;align-items:center;margin:8px 0}
+footer{max-width:920px;margin:14px auto;color:var(--muted)}
+
+@media(min-width:800px){
+	#auth{display:flex;gap:12px}
+	#auth .card{flex:1}
+}

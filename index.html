@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>CloudBak - 100TB Demo</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+		<h1>CloudBak — 100TB Storage (Demo)</h1>
+		<div id="userArea"></div>
+	</header>
+
+	<main>
+		<section id="auth">
+			<div class="card">
+				<h2>Sign Up</h2>
+				<input id="suName" placeholder="Full name" />
+				<input id="suEmail" placeholder="Email" />
+				<input id="suPwd" placeholder="Password" type="password" />
+				<button id="btnSignUp">Create account</button>
+			</div>
+
+			<div class="card">
+				<h2>Login</h2>
+				<input id="liEmail" placeholder="Email" />
+				<input id="liPwd" placeholder="Password" type="password" />
+				<button id="btnLogin">Sign in</button>
+			</div>
+		</section>
+
+		<section id="dashboard" class="hidden">
+			<div class="card">
+				<div class="row space-between">
+					<h2>Dashboard</h2>
+					<div>
+						<span id="storageInfo">Used: 0 / 100 TB</span>
+						<button id="btnLogout">Logout</button>
+					</div>
+				</div>
+
+				<div id="welcome"></div>
+
+				<div class="actions">
+					<label class="file-label">Add file (photo, video, apk, doc)
+						<input id="fileInput" type="file" multiple />
+					</label>
+					<button id="btnSimulateDownload">Simulate Download</button>
+				</div>
+
+				<div class="premium">
+					<button id="btnBuyPremium">Buy Premium — $399</button>
+					<input id="unlockCode" placeholder="Enter code to unlock features (try 100)" />
+					<button id="btnEnterCode">Enter</button>
+				</div>
+
+				<div id="filesList"></div>
+			</div>
+		</section>
+
+		<section class="card" id="suggestions">
+			<h3>Suggested Architecture (for production)</h3>
+			<ul>
+				<li>Object store: MinIO/Ceph (self-hosted) or AWS S3 / Backblaze / Wasabi</li>
+				<li>Metadata DB: PostgreSQL for users, quotas, and file metadata</li>
+				<li>Backend: Go or Node.js microservices behind an API gateway</li>
+				<li>Auth: OAuth2/JWT + optional MFA</li>
+				<li>Orchestration: Kubernetes for production, Docker for local dev</li>
+				<li>CDN: Cloudflare / CloudFront for large file downloads</li>
+				<li>Monitoring: Prometheus/Grafana, ELK for logs</li>
+			</ul>
+		</section>
+	</main>
+
+	<footer>
+		<small>Demo only — not for production. See README for deployment guide.</small>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
